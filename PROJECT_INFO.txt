@@ -1,0 +1,8 @@
+Project: AYYUB POYGACHI
+Android applicationId: com.ayyub.poygachi
+Engine: Native Android + OpenGL ES 2.0
+Language: Kotlin
+Build system: Gradle Kotlin DSL
+Compile SDK: 35
+Min SDK: 23
+Target SDK: 35
